@@ -1,0 +1,580 @@
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:460: RuntimeWarning: Mean of empty slice
+  uData=np.nanmean([uData,np.roll(uData,-1,axis=2)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
+/data/mileshsieh/emulator_verify/codes/vvmDataUtil.py:468: RuntimeWarning: Mean of empty slice
+  vData=np.nanmean([vData,np.roll(vData,-1,axis=1)],axis=0)
